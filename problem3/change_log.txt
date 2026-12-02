@@ -1,0 +1,5 @@
+변경 전 권한
+-r-x------ 1 aa237 aa237 29 Dec  3 05:34 private.sh
+변경 후 권한
+-r-x------ 1 aa237 aa237 29 Dec  3 05:34 private.sh
+변경 시간: Thu Dec  3 05:54:00 KST 2026
